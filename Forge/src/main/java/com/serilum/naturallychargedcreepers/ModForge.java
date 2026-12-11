@@ -1,7 +1,7 @@
 package com.serilum.naturallychargedcreepers;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.naturallychargedcreepers.forge.config.IntegrateForgeConfig;
 import com.serilum.naturallychargedcreepers.forge.events.ForgeCreeperChargeEvent;
 import com.serilum.naturallychargedcreepers.util.Reference;

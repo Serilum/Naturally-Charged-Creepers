@@ -1,6 +1,6 @@
 package com.serilum.naturallychargedcreepers.events;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.naturallychargedcreepers.config.ConfigHandler;
 import com.serilum.naturallychargedcreepers.util.Reference;
 import net.minecraft.world.entity.Entity;
